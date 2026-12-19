@@ -6,6 +6,7 @@ I am installing these virtual machines to get more hands-on practice with differ
 
 <h1>Step 1: Download Software and Servers</h1>
 <img width="63" height="69" alt="Screenshot 2026-12-18 at 7 25 18 PM" src="https://github.com/user-attachments/assets/3c794613-779b-40ca-a944-83e60a031a0a" />
+
 I'm using VMware to run my machines. After following the instruction steps listed on their website, I was able to get the application running.
 
 <img width="750" height="382" alt="Screenshot 2026-12-18 at 7 28 58 PM" src="https://github.com/user-attachments/assets/4e2247c0-ef4c-42d7-9d44-446bbafac7da" />
